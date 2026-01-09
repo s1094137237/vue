@@ -1,0 +1,78 @@
+
+
+/* 基礎樣式 */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: #333;
+  color: white;
+  position: relative;
+}
+.logo{
+
+  margin-left: 20px;
+}
+.nav-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  margin-right: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+/* 漢堡按鈕樣式 */
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 100;
+}
+
+.hamburger span, .hamburger span::before, .hamburger span::after {
+  display: block;
+  width: 25px;
+  height: 3px;
+  background: white;
+  transition: 0.3s;
+  position: relative;
+}
+
+/* RWD 響應式設定 */
+@media (max-width: 768px) {
+  .desktop-menu {
+    display: none;
+  }
+  .hamburger {
+    display: block;
+  }
+  .mobile-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #444;
+    flex-direction: column;
+    padding: 1rem 0;
+    list-style: none;
+    text-align: center;
+  }
+  .mobile-menu li {
+    padding: 10px 0;
+  }
+}
+
+/* 動畫效果 */
+.slide-enter-active, .slide-leave-active {
+  transition: all 0.3s ease;
+}
+.slide-enter-from, .slide-leave-to {
+  opacity: 0;
+  transform: translateY(-10px);
+}
